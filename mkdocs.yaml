@@ -1,0 +1,10 @@
+site_name: python
+site_description: Main documentation for python
+repo_url: https://github.com/vinaysingh19/python
+edit_uri: edit/main/docs
+
+plugins:
+  - techdocs-core
+
+nav:
+  - Home: index.md
